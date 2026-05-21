@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  --primary-color: #A67B5B; /* Single color: soft brown */
+  --bg-cream: #efebe9;
+  --text-dark: #2c2c2c;
+  --text-light: #ffffff;
+
+  --font-family-body: 'Outfit', sans-serif;
+  --font-family-heading: 'Playfair Display', serif;
+}
+
+* {
+  font-family: var(--font-family-body) !important;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-heading) !important;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+  color: var(--primary-color);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  opacity: 0.9;
+}
+
+.btn-outline-primary {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+.text-primary-brown {
+  color: var(--primary-color) !important;
+}
+
+/* Override Bootstrap Navbar */
+.navbar {
+  background-color: var(--text-light);
+}
+.navbar-brand, .nav-link {
+  color: var(--primary-color) !important;
+}
+.nav-link:hover {
+  opacity: 0.8;
+}
